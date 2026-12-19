@@ -1,9 +1,0 @@
-# Tested with Python 3.12. Install with:  pip install -r requirements.txt
-cryptography>=50.0.0      # RSA-OAEP, AES-GCM, HKDF and ML-KEM (FIPS 203) via OpenSSL
-kyber-py==1.2.0           # pure-Python ML-KEM: used ONLY for cross-checks and an educational reference
-numpy>=2.0
-pandas>=2.2
-matplotlib>=3.8
-psutil>=5.9
-# Optional, only for the notebook (analysis.ipynb):
-# notebook
