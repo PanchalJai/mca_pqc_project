@@ -1,0 +1,7 @@
+experiment,algorithm,parameter,object,bytes,note
+exp1,RSA-OAEP,RSA-2048,public_key,294,DER SubjectPublicKeyInfo
+exp1,RSA-OAEP,RSA-2048,private_key,1216,"DER PKCS#8, unencrypted"
+exp1,RSA-OAEP,RSA-2048,ciphertext,256,OAEP output = modulus length
+exp1,RSA-OAEP,RSA-3072,public_key,422,DER SubjectPublicKeyInfo
+exp1,RSA-OAEP,RSA-3072,private_key,1793,"DER PKCS#8, unencrypted"
+exp1,RSA-OAEP,RSA-3072,ciphertext,384,OAEP output = modulus length

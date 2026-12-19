@@ -1,0 +1,4 @@
+key_bits,classical_log2_trials,grover_log2_iterations,note
+128,128,63.65,"theoretical: iterations only, excludes the cost of the AES circuit per iteration"
+192,192,95.65,"theoretical: iterations only, excludes the cost of the AES circuit per iteration"
+256,256,127.65,"theoretical: iterations only, excludes the cost of the AES circuit per iteration"

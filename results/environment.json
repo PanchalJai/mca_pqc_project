@@ -1,0 +1,35 @@
+{
+  "timestamp_local": "2026-12-17T22:46:05",
+  "os": "Windows 11 (10.0.26300)",
+  "machine": "AMD64",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz",
+  "cpu_logical_cores": 8,
+  "cpu_physical_cores": 4,
+  "ram_gb": 7.8,
+  "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "on_battery": true,
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "python_implementation": "CPython",
+  "openssl_in_cryptography": "OpenSSL 4.1.1 1 Dec 2026",
+  "packages": {
+    "cryptography": "51.0.1",
+    "kyber-py": "1.2.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2"
+  },
+  "settings": {
+    "quick": false,
+    "include_rsa3072": true,
+    "n_fast": 1000,
+    "n_rsa2048_keygen": 100,
+    "n_rsa3072_keygen": 30,
+    "n_pipeline": 1000,
+    "n_pure_python": 50,
+    "warmup": 50,
+    "warmup_keygen": 3,
+    "n_shor_trials": 200,
+    "seed": 12345
+  }
+}

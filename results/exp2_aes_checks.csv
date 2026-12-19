@@ -1,0 +1,9 @@
+experiment,test,passed,detail
+exp2,"AES-256-GCM round trip, 1024 bytes",True,
+exp2,"AES-256-GCM round trip, 10240 bytes",True,
+exp2,"AES-256-GCM round trip, 102400 bytes",True,
+exp2,"AES-256-GCM round trip, 1048576 bytes",True,
+exp2,modified ciphertext is rejected (InvalidTag),True,
+exp2,modified associated data is rejected,True,
+exp2,wrong nonce is rejected,True,
+exp2,wrong key is rejected,True,

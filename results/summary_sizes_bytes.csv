@@ -1,0 +1,5 @@
+parameter,ciphertext,private_key,private_key_as_stored_by_library,private_key_expanded_FIPS203,public_key,shared_secret
+ML-KEM-1024,1568.0,,64.0,3168.0,1568.0,32.0
+ML-KEM-768,1088.0,,64.0,2400.0,1184.0,32.0
+RSA-2048,256.0,1216.0,,,294.0,
+RSA-3072,384.0,1793.0,,,422.0,

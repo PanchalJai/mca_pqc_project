@@ -1,0 +1,8 @@
+experiment,algorithm,parameter,object,bytes,note
+exp2,AES-GCM,AES-256,ciphertext_for_1024B_message,1040,plaintext + 16-byte tag (nonce 12 bytes sent separately)
+exp2,AES-GCM,AES-256,ciphertext_for_10240B_message,10256,plaintext + 16-byte tag (nonce 12 bytes sent separately)
+exp2,AES-GCM,AES-256,ciphertext_for_102400B_message,102416,plaintext + 16-byte tag (nonce 12 bytes sent separately)
+exp2,AES-GCM,AES-256,ciphertext_for_1048576B_message,1048592,plaintext + 16-byte tag (nonce 12 bytes sent separately)
+exp2,AES-GCM,AES-256,key,32,raw key
+exp2,AES-GCM,AES-256,nonce,12,96-bit nonce
+exp2,AES-GCM,AES-256,tag,16,128-bit authentication tag

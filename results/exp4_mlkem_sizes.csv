@@ -1,0 +1,20 @@
+experiment,algorithm,parameter,object,bytes,note
+exp4,ML-KEM,ML-KEM-768,public_key,1184,"encapsulation key, raw (FIPS 203)"
+exp4,ML-KEM,ML-KEM-768,private_key_as_stored_by_library,64,64-byte seed (d||z): the library stores the private key as a seed
+exp4,ML-KEM,ML-KEM-768,ciphertext,1088,raw (FIPS 203)
+exp4,ML-KEM,ML-KEM-768,shared_secret,32,
+exp4,ML-KEM,ML-KEM-768,private_key_expanded_FIPS203,2400,decapsulation key in the expanded form of FIPS 203 (from kyber-py)
+exp4,ML-KEM,ML-KEM-1024,public_key,1568,"encapsulation key, raw (FIPS 203)"
+exp4,ML-KEM,ML-KEM-1024,private_key_as_stored_by_library,64,64-byte seed (d||z): the library stores the private key as a seed
+exp4,ML-KEM,ML-KEM-1024,ciphertext,1568,raw (FIPS 203)
+exp4,ML-KEM,ML-KEM-1024,shared_secret,32,
+exp4,ML-KEM,ML-KEM-1024,private_key_expanded_FIPS203,3168,decapsulation key in the expanded form of FIPS 203 (from kyber-py)
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-512,public_key,800,
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-512,private_key_expanded_FIPS203,1632,
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-512,ciphertext,768,
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-768,public_key,1184,
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-768,private_key_expanded_FIPS203,2400,
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-768,ciphertext,1088,
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-1024,public_key,1568,
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-1024,private_key_expanded_FIPS203,3168,
+exp4,"ML-KEM (pure Python, kyber-py)",ML-KEM-1024,ciphertext,1568,

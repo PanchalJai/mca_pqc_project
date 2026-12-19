@@ -1,0 +1,9 @@
+experiment,algorithm,parameter,object,bytes,note
+exp5,RSA-2048 + AES-256-GCM,,public_key_sent_per_session_if_ephemeral,294,
+exp5,RSA-2048 + AES-256-GCM,,key_establishment_ciphertext,256,
+exp5,RSA-2048 + AES-256-GCM,,bytes_exchanged_ephemeral,578,public key + KEM ciphertext + 12-byte nonce + 16-byte GCM tag
+exp5,RSA-2048 + AES-256-GCM,,bytes_exchanged_static,284,KEM ciphertext + nonce + tag (public key already distributed)
+exp5,ML-KEM-768 + AES-256-GCM,,public_key_sent_per_session_if_ephemeral,1184,
+exp5,ML-KEM-768 + AES-256-GCM,,key_establishment_ciphertext,1088,
+exp5,ML-KEM-768 + AES-256-GCM,,bytes_exchanged_ephemeral,2300,public key + KEM ciphertext + 12-byte nonce + 16-byte GCM tag
+exp5,ML-KEM-768 + AES-256-GCM,,bytes_exchanged_static,1116,KEM ciphertext + nonce + tag (public key already distributed)

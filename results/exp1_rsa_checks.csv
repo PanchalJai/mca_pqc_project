@@ -1,0 +1,7 @@
+experiment,test,passed,detail
+exp1,RSA-2048 OAEP round trip (1000 random 32-byte messages),True,
+exp1,"RSA-2048 maximum OAEP plaintext = 190 bytes accepted, 191 rejected",True,
+exp1,RSA-2048 decryption with the wrong private key is rejected,True,
+exp1,RSA-3072 OAEP round trip (1000 random 32-byte messages),True,
+exp1,"RSA-3072 maximum OAEP plaintext = 318 bytes accepted, 319 rejected",True,
+exp1,RSA-3072 decryption with the wrong private key is rejected,True,
